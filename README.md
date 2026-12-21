@@ -8,7 +8,13 @@
 
 ## 현재 버전
 
-**v1.00**: [Releases](../../releases)에서 받을 수 있습니다.
+**v1.01**: [Releases](../../releases)에서 받을 수 있습니다.
+
+### v1.01 변경점
+- 전투 중 적 이름표가 노이즈처럼 깨지거나 안 보이던 문제를 고쳤습니다. (PPSSPP 하드웨어 렌더링에서 생기던 문제)
+- 이벤트 영상에서 한글 자막이 나올 때 화면이 번지거나 글자 잔상이 남던 문제를 고쳤습니다. (「에이전트 전용 데쿠」 장면, 화 제목 영상, 아르테미스 결승 영상 등 21개를 다시 만듦)
+- 「에이전트 전용 데쿠」 자막이 사라질 때 잠깐 보이던 일본어를 없앴습니다.
+- 적 이름 표기 통일: 검은옷 보스 → 검은 양복 보스
 
 ## 한글화 범위
 
@@ -35,18 +41,19 @@ CSO는 ISO로 푼 뒤 적용하세요.
 ### 1. 원클릭 (Windows)
 1. 릴리스 압축 파일을 원본 ISO가 있는 폴더에 풉니다.
 2. `apply-patch.bat`을 실행합니다. (원본 ISO를 bat 위로 끌어 놓아도 됩니다)
-3. 같은 폴더에 `Danball Senki Boost KO v1.00.iso`가 만들어집니다. 원본은 바뀌지 않습니다.
+3. 같은 폴더에 `Danball Senki Boost KO v1.01.iso`가 만들어집니다. 원본은 바뀌지 않습니다.
 
 ### 2. xdelta UI / Delta Patcher / 명령줄
 ```
-xdelta3.exe -d -s "Danball Senki Boost (Japan).iso" Danball-Senki-Boost-KO-v1.00.xdelta "Danball Senki Boost KO v1.00.iso"
+xdelta3.exe -d -s "Danball Senki Boost (Japan).iso" Danball-Senki-Boost-KO-v1.01.xdelta "Danball Senki Boost KO v1.01.iso"
 ```
 
 ## 주의
 
 - **PPSSPP 전용**입니다. 한글 입력 때문에 복호화된 EBOOT를 넣었으며, 실제 PSP 기기에서는 동작을 보장하지 않습니다.
 - 게임 내 **인스톨 데이터를 지우세요** (`PSP/SAVEDATA/ULJM05990Install`). 남아 있으면 일본어 원본 파일을 읽습니다.
-- 일본어판에서 만든 세이브스테이트는 쓰지 마세요. 일반 세이브는 이어서 쓸 수 있습니다. 시작 전에 백업하세요.
+- 일본어판이나 이전 버전 패치에서 만든 세이브스테이트는 쓰지 마세요. 일반 세이브는 이어서 쓸 수 있습니다. 시작 전에 백업하세요.
+- PPSSPP 그래픽 설정의 「GPU 읽기 건너뛰기(Skip GPU readbacks)」는 끄세요. 켜면 적 이름표가 깨질 수 있습니다. (기본값은 꺼짐)
 - 비밀번호는 이름 입력 화면의 [카나] 탭에서 입력합니다. 목록은 릴리스에 든 `비밀번호-목록.txt`를 보세요.
 
 ## 버그 제보
